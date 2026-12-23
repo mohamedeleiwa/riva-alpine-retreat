@@ -1,5 +1,8 @@
 # Riva Alpine Retreat
 
+
+[![Quality checks](https://github.com/mohamedeleiwa/riva-alpine-retreat/actions/workflows/quality.yml/badge.svg)](https://github.com/mohamedeleiwa/riva-alpine-retreat/actions/workflows/quality.yml)
+
 ![Riva Alpine Retreat](assets/images/riva.webp)
 
 **Hotel booking and transparent pricing experience** by [Mohamed Eleiwa](https://github.com/mohamedeleiwa).
